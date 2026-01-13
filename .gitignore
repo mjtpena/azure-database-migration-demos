@@ -1,0 +1,40 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+tfplan
+
+# Sensitive config & secrets
+terraform.tfvars
+.env
+.env.local
+*.key
+*.pem
+secrets/
+
+# Output/Build artifacts
+output/
+!output/.gitkeep
+*.bacpac
+*.dump
+*.sql
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.log
+*.bak
+
+# Docker
+.docker/
+docker-compose.override.yml

@@ -1,0 +1,14 @@
+# Copy this file to terraform.tfvars and update values
+
+resource_group_name = "rg-sqlmigration-demo"
+location            = "australiaeast"
+project_name        = "migration"
+database_name       = "AdventureWorksLT"
+sql_admin_username  = "sqladmin"
+sql_admin_password  = "YourSecurePassword123!"  # Change this!
+client_ip           = "YOUR.PUBLIC.IP.ADDRESS"  # Get from https://whatismyip.com
+
+tags = {
+  Environment = "Demo"
+  Project     = "SQL-Migration"
+}
